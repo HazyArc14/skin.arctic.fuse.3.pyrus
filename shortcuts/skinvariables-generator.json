@@ -4,7 +4,7 @@
     "header": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<includes>",
     "footer": "</includes>",
     "buildv": "0.3.28",
-    "skinid": "skin.arctic.fuse.3",
+    "skinid": "skin.arctic.fuse.3.pyrus",
     "getnfo": {},
     "lookup": {
         "hub_label_0": "$LOOKUP[label?menu=hubs&index=0]",
